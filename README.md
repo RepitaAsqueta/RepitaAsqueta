@@ -1,4 +1,4 @@
-## Hi there 👋
+## Noob and Learning
 
 <!--
 **RepitaAsqueta/RepitaAsqueta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
